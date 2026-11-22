@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15T12:29:56.232Z",
+ "updated": "2026-11-22T12:31:03.368Z",
  "races": [
   {
    "n": 1,
@@ -46,6 +46,22 @@
     "long": {
      "km": 9.35,
      "count": 1395
+    }
+   }
+  },
+  {
+   "n": 4,
+   "date": "2026-11-22",
+   "file": "cross-4.json",
+   "track": "track-4.json",
+   "dists": {
+    "court": {
+     "km": 4.8,
+     "count": 166
+    },
+    "long": {
+     "km": 9.5,
+     "count": 921
     }
    }
   }
